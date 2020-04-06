@@ -6,4 +6,4 @@ In order to build a beacon warp, you will require the following items:
 - 15 diamond blocks
 - 8 end rods
 - 24 slabs of any type
-- 1 Warp Core
+- 1 [Warp Core](https://github.com/SnaveSutit/SquirrelWorldWiki/wiki/Warp-Core)
