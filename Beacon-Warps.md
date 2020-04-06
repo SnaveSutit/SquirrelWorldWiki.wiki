@@ -50,3 +50,13 @@ You'll know when a warp has enough fuel as a ring particle effect will appear ar
 Just a few of the valid positions for the fueling cauldron:
 
 ![Reload the page if this text is visible](https://github.com/SnaveSutit/SquirrelWorldWiki/blob/master/images/beacon_warp/building%20the%20beacon%20warp/valid%20cauldron%20positions.png)
+
+## Unlinking
+To unlink a Beacon Warp, simply break one of the two linked Beacon Warps, The other will display a particle effect, and play a sound to let anyone nearby know that the link has been broken.
+
+## Breaking
+To remove a Beacon Warp simply destroy one of the blocks in the multiblock.
+
+### [WARNING!]
+
+You will not be returned Your Warp Core when breaking a Beacon Warp.
