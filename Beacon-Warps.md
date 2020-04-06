@@ -1,8 +1,25 @@
 # Beacon Warps
 Beacon warps are a form of warp pad that can be linked, and requires fuel to remain active. Rather than being single use you can use these as many times as you want without having to rebuild. As long as you refuel of course.
 
+## Linking
+Once you've built a Beacon Warp you'll need to link it to another for it to work.
+
+
 ## Fuel
-Beacon Warps require a fuel source in order to operate
+Beacon Warps require a fuel source in order to operate: Fire Charges.
+To fuel a Beacon Warp, simply place a cauldron within 6 blocks of the beacon block (The heart of the Beacon Warp) and drop some fire charges into it.
+
+3 Fire charges will give you 1 trip to the other warp. Only one side (The side you'll be warping from) requires fuel.
+You'll know when a warp has enough fuel as a ring particle effect will appear around the beacon beam like so:
+
+![Reload the page if this text is visible](https://github.com/SnaveSutit/SquirrelWorldWiki/blob/master/images/beacon_warp/linked%20and%20fueled%20effect.png)
+
+(This effect will not appear if the Beacon Warp is not linked as well)
+
+Just a few of the valid positions for the fueling cauldron:
+
+![Reload the page if this text is visible](https://github.com/SnaveSutit/SquirrelWorldWiki/blob/master/images/beacon_warp/building%20the%20beacon%20warp/valid%20cauldron%20positions.png)
+
 
 ## Building a Beacon Warp
 In order to build a beacon warp, you will require the following items:
@@ -12,6 +29,11 @@ In order to build a beacon warp, you will require the following items:
 - 1 [Warp Core](https://github.com/SnaveSutit/SquirrelWorldWiki/wiki/Warp-Core)
 
 The following images demonstrate how to the Beacon Warp's structure in-world
+
+### [WARNING!]
+- Build Your Beacon Warp somewhere where it has clear sky access! If the beam is not completely clear of all blocks (including blocks that the beam can travel though) You may not make it to Your destination while traveling.
+- Don't build your beacon warp in the nether, or the end. It could have explosive consequences. 
+
 ![Reload the page if this text is visible](https://github.com/SnaveSutit/SquirrelWorldWiki/blob/master/images/beacon_warp/building%20the%20beacon%20warp/step_1.png)
 
 ![Reload the page if this text is visible](https://github.com/SnaveSutit/SquirrelWorldWiki/blob/master/images/beacon_warp/building%20the%20beacon%20warp/step_2.png)
@@ -26,3 +48,6 @@ The top platform must have a hole in the middle like so:
 ![Reload the page if this text is visible](https://github.com/SnaveSutit/SquirrelWorldWiki/blob/master/images/beacon_warp/building%20the%20beacon%20warp/step_5.png)
 
 Once you have properly build the structure, Drop a [Warp Core](https://github.com/SnaveSutit/SquirrelWorldWiki/wiki/Warp-Core) on top of the beacon in the middle of the structure. Tada! You have successfully built a Beacon Warp!
+The properly assembled Beacon Warp should look like this when complete:
+
+![Reload the page if this text is visible](https://github.com/SnaveSutit/SquirrelWorldWiki/blob/master/images/beacon_warp/active%20beacon%20warp.png)
